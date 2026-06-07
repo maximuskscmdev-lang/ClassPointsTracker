@@ -35,7 +35,12 @@
       "expo-sharing",
       "expo-build-properties",
       "expo-file-system",
-      "expo-speech-recognition"
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow ClassPointsTracker to access your microphone to record voice commands."
+        }
+      ]
     ]
   }
 }
